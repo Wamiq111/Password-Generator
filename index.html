@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecurePass | Fast & Secure Password Generator</title>
+    <meta name="description"
+        content="Generate strong, secure, and random passwords instantly with SecurePass. Privacy-first local generation.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="navbar-content">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">SP</div>
+                <span>SecurePass</span>
+            </a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="advertise.html">Advertise With Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1>Password Generator</h1>
+            <p>Create strong, secure passwords instantly</p>
+        </header>
+
+        <main class="card generator-card">
+            <label class="result-label">Generated Password</label>
+            <div class="result-container">
+                <input type="text" id="password-display" readonly placeholder="P@ssw0rd123!">
+                <button id="copy-btn" class="icon-btn" title="Copy to Clipboard">
+                    <svg viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="currentColor"
+                            d="M16 1H4C2.9 1 2 1.9 2 3v14h2V3h12V1zm3 4H8C6.9 5 6 5.9 6 7v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z" />
+                    </svg>
+                </button>
+            </div>
+
+            <div id="strength-badge" class="strength-badge strong">
+                <span class="strength-dot"></span>
+                <span id="strength-text">Strength: Strong</span>
+            </div>
+
+            <div class="settings">
+                <div class="setting-item">
+                    <div class="setting-header">
+                        <label for="length-slider">Password Length: <span id="length-val">15</span></label>
+                        <span>(4-50 characters)</span>
+                    </div>
+                    <input type="range" id="length-slider" min="4" max="50" value="15">
+                </div>
+
+                <div class="setting-grid">
+                    <div class="setting-item-check">
+                        <input type="checkbox" id="uppercase" checked>
+                        <label for="uppercase">Uppercase Letters (A-Z)</label>
+                    </div>
+                    <div class="setting-item-check">
+                        <input type="checkbox" id="lowercase" checked>
+                        <label for="lowercase">Lowercase Letters (a-z)</label>
+                    </div>
+                    <div class="setting-item-check">
+                        <input type="checkbox" id="numbers" checked>
+                        <label for="numbers">Numbers (0-9)</label>
+                    </div>
+                    <div class="setting-item-check">
+                        <input type="checkbox" id="symbols" checked>
+                        <label for="symbols">Symbols (!@#$%^&*)</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button id="generate-btn" class="primary-btn">Generate Password</button>
+                <button id="refresh-btn" class="icon-btn secondary" title="Reset">
+                    <svg viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="currentColor"
+                            d="M17.65 6.35C16.2 4.9 14.21 4 12 4c-4.42 0-7.99 3.58-7.99 8s3.57 8 7.99 8c3.73 0 6.84-2.55 7.73-6h-2.08c-.82 2.33-3.04 4-5.65 4-3.31 0-6-2.69-6-6s2.69-6 6-6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35z" />
+                    </svg>
+                </button>
+            </div>
+        </main>
+
+        <section class="faq-header">
+            <h2>Frequently Asked Questions</h2>
+        </section>
+
+        <div class="faq-grid">
+            <div class="faq-item">
+                <h3>Is this password generator secure?</h3>
+                <p>Yes, all passwords are generated locally in your browser using the Web Crypto API. We never see,
+                    store, or transmit your passwords.</p>
+            </div>
+            <div class="faq-item">
+                <h3>What makes a strong password?</h3>
+                <p>A strong password should be at least 12 characters long and contain a mix of uppercase letters,
+                    lowercase letters, numbers, and symbols.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Can I use this offline?</h3>
+                <p>Yes! Once the page loads, you can use this generator completely offline without any internet
+                    connection.</p>
+            </div>
+            <div class="faq-item">
+                <h3>How unique are these passwords?</h3>
+                <p>Every password is generated using cryptographically secure random values, ensuring true uniqueness
+                    and unpredictability.</p>
+            </div>
+        </div>
+
+        <section class="security-tips">
+            <h2>Password Security Tips</h2>
+            <ul class="tips-list">
+                <li>Use unique passwords for each online account</li>
+                <li>Never share your passwords with anyone</li>
+                <li>Make passwords at least 12 characters long</li>
+                <li>Include a mix of uppercase, lowercase, numbers, and symbols</li>
+                <li>Consider using a password manager to store your passwords securely</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">SP</div>
+                <span>SecurePass</span>
+            </a>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+                <a href="advertise.html">Advertise With Us</a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 SecurePass. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
